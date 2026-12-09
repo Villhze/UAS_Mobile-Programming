@@ -1,16 +1,35 @@
-﻿# DIMUSIC (UAS Mobile Programming PRACTICUM)
+# DIMUSIC (UAS Mobile Programming PRACTICUM)
 
 Aplikasi pemutar musik modern berbasis Flutter yang memungkinkan pengguna masuk/daftar akun, memilih selera artis favorit, mencari serta memutar lagu dan album dari YouTube Music secara *real-time*, membaca lirik tersinkronisasi, dan mengelola koleksi playlist maupun lagu favorit.
 
 ## 🖼️ *App Preview*
 
-| Login & Guest | Onboarding Artis | Home Page | Music Search |
-|:------------------:|:-----------:|:-----------:|:------------------:|
-| ![Login](assets/loginpage.png) | ![TastePicker](assets/tastepicker.png) | ![Home](assets/home.png) | ![Search](assets/musicpage.png) |
-
-| Music Player | Synced Lyrics | Playlists Collection | Profile Page |
-|:------------------:|:-----------:|:-----------:|:------------------:|
-| ![MusicPlayer](assets/musicplayerpage.png) | ![Lyrics](assets/lyricspage.png) | ![Playlists](assets/playlistpage.png) | ![Profile](assets/profilepage.png) |
+<table>
+  <tr>
+    <th align="center">Login &amp; Guest</th>
+    <th align="center">Onboarding Artis</th>
+    <th align="center">Home Page</th>
+    <th align="center">Music Search</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/loginpage.png" alt="Login" width="200" /></td>
+    <td align="center"><img src="assets/tastepicker.png" alt="TastePicker" width="200" /></td>
+    <td align="center"><img src="assets/home.png" alt="Home" width="200" /></td>
+    <td align="center"><img src="assets/musicpage.png" alt="Search" width="200" /></td>
+  </tr>
+  <tr>
+    <th align="center">Music Player</th>
+    <th align="center">Synced Lyrics</th>
+    <th align="center">Playlists Collection</th>
+    <th align="center">Profile Page</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/musicplayerpage.png" alt="MusicPlayer" width="200" /></td>
+    <td align="center"><img src="assets/lyricspage.png" alt="Lyrics" width="200" /></td>
+    <td align="center"><img src="assets/playlistpage.png" alt="Playlists" width="200" /></td>
+    <td align="center"><img src="assets/profilepage.png" alt="Profile" width="200" /></td>
+  </tr>
+</table>
 
 ---
 
